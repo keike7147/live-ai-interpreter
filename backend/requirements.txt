@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+websockets
+openai
+edge-tts
+sounddevice
+numpy
+python-dotenv
+miniaudio
+sherpa-onnx
+piper-tts
+onnxruntime-gpu
+kokoro-onnx
+dashscope
+python-multipart
